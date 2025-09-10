@@ -1,0 +1,291 @@
+body {
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    margin-top: 20px;
+}
+
+hr {
+    width: 80%;
+    margin: auto;
+    margin-top: 25px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+   
+}
+
+.logo h3{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+}
+
+header .menus {
+    display: flex;
+    margin-left: -25%;
+}
+  
+.menus a {
+    text-decoration: none;
+    margin-left: 20px;
+    font-family: "Montserrat", sans-serif;
+    color: rgb(134, 134, 134);
+    font-size: 15px;
+    font-weight: 500;
+
+}
+
+header .profile {
+    display: flex;
+    align-items: center;
+}
+
+.profile img {
+    width: 40px;
+    margin-left: 30px;
+  
+}
+
+.first-section {
+    margin-top: 80px;
+}
+
+.grid-images {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.grid-images img {
+    width: 70px;
+    border-radius: 10px;
+}
+
+.grid-images img:hover {
+    border-radius: 10px;
+    opacity: 50%;
+}
+
+.image {
+    border: 3px solid rgb(189, 84, 4);;
+    border-radius: 14px;
+}
+
+
+.item1 img {
+    width: 90%;
+    border-radius: 20px;
+}
+
+.item3 {
+    text-align: left;
+    font-family: "Montserrat", sans-serif;
+    margin-top: 30px;
+}
+
+.item3 p {
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    color: grey;
+}
+
+span{
+    color: grey;
+    font-weight: 400;
+}
+
+.item3 h1 {
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif; 
+}
+
+.currency {
+    display: flex;
+    font-family: "Montserrat", sans-serif; 
+}
+
+.currency h3 {
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif; 
+}
+
+.currency p {
+    padding: 3px 10px 3px 10px;
+    background-color: black;
+    color: white;
+    border-radius: 7px;
+    margin-left: 15px;
+}
+
+.money span {
+   font-family: "Montserrat", sans-serif; 
+   text-decoration: line-through;
+   font-weight: 650;
+}
+
+.under-container {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.sign {
+    width: 160px;
+    background-color: rgb(228, 224, 224);
+    border-radius: 10px;
+    height: 50px;
+    padding: 10px;  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sign p {
+    padding-top: 15px;
+    color: black;
+    font-size: 18px;
+    font-weight: 700; 
+}
+
+.products {
+    display: flex;
+    width: 250px;
+    background-color: rgb(255,125,27);
+    padding: 10px 50px 10px 50px; 
+    border-radius: 10px;
+    height: 55px;
+    margin-left: 20px;
+}
+
+.products p {
+    text-align: center;
+    margin: 0px;
+    color: black;
+    font-size: 17px;
+    margin-left: 10px;
+    margin-top: 5px;
+
+}
+
+.products svg {
+    margin-top: 5px;
+}
+
+/* Responsiveness */
+@media (max-width: 992px) {
+
+    header .menus {
+        display: none;
+    }
+
+    .header-container {
+        display: flex;
+        align-items: center;
+        width: 90%;
+    }
+
+    .header-container .logo h3 {
+        margin-left: -110px;
+        font-size: 25px;
+    }
+
+    .header-container img {
+        margin-top: -5px;
+    }
+
+    .grid-images {
+        display: none;
+    }
+
+    .col-lg-5 {
+        width: 500px;
+        padding: 0px;
+    }
+
+    hr {
+        display: none;
+    }
+
+    .item1 {
+        display: none;
+    }
+
+    .carousel {
+        margin-top: -70px;
+    }
+
+    .carousel-item img {
+        width: 500px;
+       
+    }
+
+    .carousel-control-prev-icon {
+        background-color: rgb(0, 0, 0);
+        border-radius: 10px;
+    }
+
+    .carousel-control-next-icon {
+        background-color: rgb(0, 0, 0);
+        border-radius: 10px;
+    }
+    
+    .money {
+        display: none;
+    }
+
+    .money-1 {
+        margin-top: 5px;
+        margin-left: 40%;
+    }
+
+    .money-1 span {
+        font-family: "Montserrat", sans-serif; 
+        text-decoration: line-through;
+        font-weight: 650;
+    }
+
+    .under-container {
+        display: grid;
+        gap: 10px;
+    }
+
+    .sign {
+        width: 90%;
+        margin: auto;
+    }
+
+    .products {
+        width: 90%;
+        margin: auto;
+    }
+
+    .products svg {
+        margin-left: 55px;
+    }
+    
+}
+
+@media (min-width: 993px) {
+    .header-container .svg {
+        display: none;
+    }
+
+    .carousel {
+        display: none;
+    }
+
+    .money-1 {
+        display: none;
+    }
+}
